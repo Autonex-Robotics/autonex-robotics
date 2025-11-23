@@ -1,6 +1,6 @@
-import { Button } from "@/components/ui/button";
+import { GradientButton } from "@/components/ui/gradient-button";
 import { ChevronRight } from "lucide-react";
-import heroBanner from "@/assets/hero-banner.png";
+import AnimatedShaderBackground from "@/components/ui/animated-shader-background";
 
 const Hero = () => {
   const scrollToSection = (id: string) => {
@@ -12,15 +12,11 @@ const Hero = () => {
 
   return (
     <section className="relative min-h-screen flex items-center pt-16 overflow-hidden">
-      {/* Background Image */}
-      <div className="absolute inset-0 z-0">
-        <img
-          src={heroBanner}
-          alt="Robotics technology background"
-          className="w-full h-full object-cover opacity-40"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/50" />
-      </div>
+      {/* Animated Shader Background */}
+      <AnimatedShaderBackground />
+      
+      {/* Overlay for readability */}
+      <div className="absolute inset-0 bg-background/40 z-[1]" />
 
       {/* Content */}
       <div className="container mx-auto px-4 lg:px-8 relative z-10">
@@ -30,33 +26,31 @@ const Hero = () => {
             <span className="block text-primary mt-2">Robotics & AI</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 leading-relaxed">
-            Join SIET's premier robotics club. Learn, innovate, and create
+            Join State Institute of Engineering and Technology Panchkula's official robotics club. Learn, innovate, and create
             cutting-edge automation projects with hands-on experience and
             industry mentorship.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button
+            <GradientButton
               onClick={() => scrollToSection("join")}
-              size="lg"
-              className="bg-primary text-primary-foreground hover:bg-primary/90 font-semibold text-lg h-14 px-8 shadow-lg shadow-primary/20"
+              className="text-lg h-14 px-8"
             >
               Get Involved
               <ChevronRight className="ml-2" size={20} />
-            </Button>
-            <Button
+            </GradientButton>
+            <GradientButton
               onClick={() => scrollToSection("projects")}
-              size="lg"
-              variant="outline"
-              className="border-primary/50 text-primary hover:bg-primary/10 font-semibold text-lg h-14 px-8"
+              variant="secondary"
+              className="text-lg h-14 px-8"
             >
               See Projects
-            </Button>
+            </GradientButton>
           </div>
         </div>
       </div>
 
       {/* Decorative Glow */}
-      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-glow-pulse pointer-events-none" />
+      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-glow-pulse pointer-events-none z-[1]" />
     </section>
   );
 };

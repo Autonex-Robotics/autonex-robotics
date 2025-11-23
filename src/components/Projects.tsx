@@ -29,10 +29,9 @@ const Projects = () => {
     <section id="projects" className="py-20 px-4 lg:px-8 bg-muted/30">
       <div className="container mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Projects Coming Soon</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            See what our members have built. From autonomous systems to industrial
-            automation.
+            Stay tuned for exciting robotics and automation projects from our members.
           </p>
         </div>
 
