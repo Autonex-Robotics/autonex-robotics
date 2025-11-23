@@ -16,7 +16,7 @@ const JoinCTA = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <GradientButton
               className="text-lg h-14 px-8"
-              onClick={() => window.open("#", "_blank")}
+              onClick={() => window.open("YOUR_GOOGLE_FORM_LINK_HERE", "_blank")}
             >
               Join
               <ArrowRight className="ml-2" size={20} />
@@ -33,7 +33,7 @@ const JoinCTA = () => {
             </GradientButton>
           </div>
           <p className="text-sm text-muted-foreground mt-6">
-            Open to all State Institute of Engineering and Technology Panchkula students. No prior experience required.
+            Any Branch student can join. No prior experience needed, Just a laptop and a ambition
           </p>
         </div>
       </div>
