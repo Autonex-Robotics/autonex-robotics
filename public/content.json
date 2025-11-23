@@ -1,8 +1,8 @@
 {
-  "siteTitle": "AUTONEX - SIET Robotics & Automation Club",
+  "siteTitle": "AUTONEX - State Institute of Engineering and Technology Panchkula Robotics & Automation Club",
   "tagline": "Build the Future with Robotics & AI",
   "heroHeading": "Build the Future with Robotics & AI",
-  "heroSubheading": "Join SIET's premier robotics club. Learn, innovate, and create cutting-edge automation projects with hands-on experience and industry mentorship.",
+  "heroSubheading": "Join State Institute of Engineering and Technology Panchkula's official robotics club. Learn, innovate, and create cutting-edge automation projects with hands-on experience and industry mentorship.",
   "features": [
     {
       "title": "Hands-On Workshops",
@@ -65,7 +65,7 @@
     "github": "#"
   },
   "contact": {
-    "email": "contact@autonex.club",
-    "location": "Robotics Lab, SIET Campus"
+    "email": "your.email@example.com",
+    "location": "Your Venue Here"
   }
 }

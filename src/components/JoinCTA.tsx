@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { GradientButton } from "@/components/ui/gradient-button";
 import { ArrowRight } from "lucide-react";
 
 const JoinCTA = () => {
@@ -14,28 +14,26 @@ const JoinCTA = () => {
             you're a beginner or experienced, there's a place for you at AUTONEX.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              size="lg"
-              className="bg-primary text-primary-foreground hover:bg-primary/90 font-semibold text-lg h-14 px-8 shadow-lg shadow-primary/20"
+            <GradientButton
+              className="text-lg h-14 px-8"
               onClick={() => window.open("#", "_blank")}
             >
-              Apply for Membership
+              Join
               <ArrowRight className="ml-2" size={20} />
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-primary/50 text-primary hover:bg-primary/10 font-semibold text-lg h-14 px-8"
+            </GradientButton>
+            <GradientButton
+              variant="secondary"
+              className="text-lg h-14 px-8"
               onClick={() => {
                 const element = document.getElementById("contact");
                 if (element) element.scrollIntoView({ behavior: "smooth" });
               }}
             >
               Contact Us
-            </Button>
+            </GradientButton>
           </div>
           <p className="text-sm text-muted-foreground mt-6">
-            Open to all SIET students. No prior experience required.
+            Open to all State Institute of Engineering and Technology Panchkula students. No prior experience required.
           </p>
         </div>
       </div>

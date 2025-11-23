@@ -13,7 +13,7 @@ const Footer = () => {
               <span className="text-lg font-bold">AUTONEX</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              SIET's premier robotics and automation club. Building the next
+              State Institute of Engineering and Technology Panchkula's official robotics and automation club. Building the next
               generation of engineers and innovators.
             </p>
           </div>
@@ -65,14 +65,14 @@ const Footer = () => {
               <li className="flex items-center gap-2">
                 <Mail size={16} className="text-primary" />
                 <a
-                  href="mailto:contact@autonex.club"
+                  href="mailto:your.email@example.com"
                   className="hover:text-primary transition-colors"
                 >
-                  contact@autonex.club
+                  your.email@example.com
                 </a>
               </li>
               <li>
-                <span className="block">Robotics Lab, SIET Campus</span>
+                <span className="block">Your Venue Here</span>
               </li>
             </ul>
           </div>
