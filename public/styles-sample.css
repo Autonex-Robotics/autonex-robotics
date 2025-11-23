@@ -1,0 +1,226 @@
+/**
+ * AUTONEX Design System - Style Reference
+ * Use these CSS variables and classes for consistent styling
+ */
+
+/* ============================================
+   COLOR VARIABLES (HSL Format)
+   ============================================ */
+
+:root {
+  /* Background Colors */
+  --background: 222 80% 8%;           /* #071022 - Dark navy */
+  --card: 207 53% 7%;                 /* #08121a - Card surface */
+  --muted: 207 53% 12%;               /* Muted backgrounds */
+  
+  /* Text Colors */
+  --foreground: 180 10% 95%;          /* Primary text */
+  --muted-foreground: 194 18% 68%;   /* #9fb6bd - Secondary text */
+  
+  /* Brand Colors */
+  --primary: 175 100% 41%;            /* #00d1bf - Teal accent */
+  --primary-foreground: 222 80% 8%;  /* Text on primary */
+  --secondary: 172 85% 66%;           /* #60f2df - Soft cyan */
+  --accent: 172 85% 66%;              /* Accent highlights */
+  
+  /* Borders & Inputs */
+  --border: 207 53% 15%;              /* Border color */
+  --input: 207 53% 12%;               /* Input background */
+  --ring: 175 100% 41%;               /* Focus ring (primary) */
+  
+  /* Effects */
+  --glow-primary: 175 100% 50%;       /* Glow effect color */
+  --glow-secondary: 172 85% 70%;      /* Secondary glow */
+}
+
+/* ============================================
+   BUTTON STYLES
+   ============================================ */
+
+/* Primary Button (Teal) */
+.btn-primary {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px hsla(var(--primary) / 0.2);
+}
+
+.btn-primary:hover {
+  background-color: hsl(175 100% 35%);
+  box-shadow: 0 6px 20px hsla(var(--primary) / 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-primary:focus {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+/* Outline Button */
+.btn-outline {
+  background-color: transparent;
+  color: hsl(var(--primary));
+  border: 2px solid hsl(var(--primary) / 0.5);
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background-color: hsl(var(--primary) / 0.1);
+  border-color: hsl(var(--primary));
+}
+
+.btn-outline:focus {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+/* ============================================
+   CARD STYLES
+   ============================================ */
+
+.card {
+  background-color: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: hsl(var(--primary) / 0.5);
+  transform: translateY(-4px);
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  line-height: 1.2;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: hsl(var(--foreground));
+  background-color: hsl(var(--background));
+  line-height: 1.6;
+}
+
+.text-muted {
+  color: hsl(var(--muted-foreground));
+}
+
+/* ============================================
+   FOCUS STYLES (Accessibility)
+   ============================================ */
+
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Container */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Gradient Text */
+.text-gradient-primary {
+  background: linear-gradient(135deg, 
+    hsl(var(--primary)), 
+    hsl(var(--secondary))
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow Effect */
+.glow-effect {
+  box-shadow: 0 0 20px hsla(var(--glow-primary) / 0.3);
+}
+
+/* Section Spacing */
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* ============================================
+   RESPONSIVE BREAKPOINTS
+   ============================================ */
+
+/* Mobile First Approach */
+/* sm: 640px */
+/* md: 768px */
+/* lg: 1024px */
+/* xl: 1280px */
+/* 2xl: 1536px */
+
+/* Example:
+@media (min-width: 768px) {
+  .container {
+    padding: 0 2rem;
+  }
+}
+*/
+
+/* ============================================
+   NOTES
+   ============================================
+   - All colors use HSL format for consistency
+   - No glass/frosted blur effects (per design requirements)
+   - High contrast ratios for accessibility (WCAG AA)
+   - Smooth transitions for better UX
+   - Focus styles for keyboard navigation
+   - Uses Inter font family for modern tech aesthetic
+   - Color palette: Dark navy + Teal/Cyan accents
+   ============================================ */

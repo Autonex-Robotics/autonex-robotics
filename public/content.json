@@ -1,0 +1,71 @@
+{
+  "siteTitle": "AUTONEX - SIET Robotics & Automation Club",
+  "tagline": "Build the Future with Robotics & AI",
+  "heroHeading": "Build the Future with Robotics & AI",
+  "heroSubheading": "Join SIET's premier robotics club. Learn, innovate, and create cutting-edge automation projects with hands-on experience and industry mentorship.",
+  "features": [
+    {
+      "title": "Hands-On Workshops",
+      "description": "Regular technical workshops covering Arduino, ROS, IoT, and advanced robotics. Learn by building real projects from day one."
+    },
+    {
+      "title": "Project Mentorship",
+      "description": "Work alongside experienced members and faculty on cutting-edge projects. Get guidance from concept to competition-ready prototypes."
+    },
+    {
+      "title": "Industry Tie-ups",
+      "description": "Connect with leading robotics companies and startups. Gain exposure to real-world automation challenges and career opportunities."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Autonomous Line Follower",
+      "description": "Arduino-based autonomous vehicle with IR sensors and PID control. Competed in national robotics competitions with top-3 finishes.",
+      "image": "project-line-follower.png"
+    },
+    {
+      "title": "6-DOF Robotic Arm",
+      "description": "Industrial-grade robotic arm with servo control and inverse kinematics. Pick-and-place automation with precision accuracy.",
+      "image": "project-robotic-arm.png"
+    },
+    {
+      "title": "IoT Monitoring System",
+      "description": "Real-time sensor dashboard with ESP32 and cloud connectivity. Monitor environmental data and control actuators remotely.",
+      "image": "project-iot-dashboard.png"
+    }
+  ],
+  "events": [
+    {
+      "title": "Arduino Bootcamp",
+      "date": "Coming Soon",
+      "time": "TBA",
+      "location": "Robotics Lab, SIET",
+      "description": "Introduction to microcontrollers and circuit design for beginners."
+    },
+    {
+      "title": "ROS Workshop",
+      "date": "Coming Soon",
+      "time": "TBA",
+      "location": "Computer Lab, SIET",
+      "description": "Learn Robot Operating System fundamentals and simulation."
+    },
+    {
+      "title": "Project Showcase",
+      "date": "Coming Soon",
+      "time": "TBA",
+      "location": "Main Auditorium, SIET",
+      "description": "Annual exhibition featuring member projects and industry demos."
+    }
+  ],
+  "ctaUrls": {
+    "joinForm": "#",
+    "contactEmail": "mailto:contact@autonex.club",
+    "instagram": "#",
+    "linkedin": "#",
+    "github": "#"
+  },
+  "contact": {
+    "email": "contact@autonex.club",
+    "location": "Robotics Lab, SIET Campus"
+  }
+}
