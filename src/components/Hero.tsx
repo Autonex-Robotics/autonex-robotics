@@ -11,10 +11,10 @@ const Hero = () => {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center pt-16 overflow-hidden">
+    <section className="relative min-h-screen flex flex-col items-center pt-16 overflow-hidden">
       {/* Animated Shader Background */}
       <AnimatedShaderBackground />
-      
+
       {/* Overlay for readability */}
       <div className="absolute inset-0 bg-background/40 z-[1]" />
 
